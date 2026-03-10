@@ -1,0 +1,32 @@
+DATA TYPES
+<br>
+_NUMBERS:
+1234,2.3,3+4j,decimal(),fraction()
+<br>
+_strings:
+"spam","bob's",b'a\o1',u'sp\xc4m'
+<br>
+_List:
+list=[1,2,3,[4,5,6,7]]
+_Tuple:
+(1,2,3,4,5)
+<br>
+_Dictionary:
+dict={"name"="jawad ali",1=45,"countary"="pakistan"}
+<br>
+_Set:
+set(1,2,3,4,5)
+<br>
+_boolean:
+true,false
+<br>
+_none:
+nothing
+<br>
+_file:
+open('jawad.txt')
+<br>
+functions,classes,modules
+<br>
+Advanced:
+generators,iterators,decorators,metaprogramming
